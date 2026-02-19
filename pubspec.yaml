@@ -1,0 +1,41 @@
+name: education
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core:
+  firebase_auth:
+  cloud_firestore:
+  dio:
+  retrofit:
+  json_annotation:
+  isar:
+  isar_flutter_libs:
+  flutter_bloc:
+  get_it:
+  injectable:
+  freezed_annotation:
+  connectivity_plus:
+  intl:
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner:
+  retrofit_generator:
+  json_serializable:
+  isar_generator:
+  injectable_generator:
+  freezed:
+
+
+flutter:
+  uses-material-design: true
